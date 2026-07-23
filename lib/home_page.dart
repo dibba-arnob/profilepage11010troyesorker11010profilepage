@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'main.dart';
 
-// profile page, same design as the image
+
 class ProfilePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
@@ -48,7 +48,7 @@ class ProfilePage extends StatelessWidget {
     );
   }
 
-  // helper function to make a circle with icon and text below it
+
   Widget circleWithIcon(IconData icon, String text) {
     return Column(
       children: [

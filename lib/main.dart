@@ -5,7 +5,7 @@ void main() {
   runApp(MyApp());
 }
 
-// colors taken from the image
+
 Color orangeColor = Color(0xFFFFA800); // app bar color
 Color bgColor = Color(0xFFF7F1FB); // page background
 Color circleColor = Color(0xFFE4D9F7); // circle background
